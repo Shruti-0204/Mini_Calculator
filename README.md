@@ -1,0 +1,2 @@
+It is a simple project involving a calculator with basic arithmetic operations like addition, subtraction, multiplication, and division.
+This project is a great example of fundamental web development concepts including HTML structure, CSS styling, and JavaScript event handling and logic
